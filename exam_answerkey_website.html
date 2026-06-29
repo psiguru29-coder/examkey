@@ -1,0 +1,701 @@
+<!DOCTYPE html>
+<html lang="hi">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Exam Answer Key 2025 — SSC, Railway, UPSC, MPSC, Bank</title>
+<meta name="description" content="SSC, Railway, UPSC, MPSC, Bank सभी परीक्षाओं की Answer Key यहाँ मिलती है। Official PDF Download करें।">
+<style>
+  :root {
+    --bg: #f5f7fa;
+    --white: #ffffff;
+    --primary: #1a56db;
+    --primary-dark: #1e429f;
+    --accent: #e02424;
+    --text: #111928;
+    --muted: #6b7280;
+    --border: #e5e7eb;
+    --green: #057a55;
+    --orange: #d03801;
+  }
+  * { margin: 0; padding: 0; box-sizing: border-box; }
+  body { font-family: 'Segoe UI', sans-serif; background: var(--bg); color: var(--text); font-size: 15px; }
+
+  /* TOP BAR */
+  .topbar {
+    background: var(--primary-dark);
+    color: #c7d7fe;
+    font-size: 0.75rem;
+    padding: 6px 16px;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+  }
+  .topbar a { color: #c7d7fe; text-decoration: none; }
+
+  /* HEADER */
+  header {
+    background: var(--primary);
+    padding: 14px 16px;
+    display: flex;
+    align-items: center;
+    gap: 12px;
+    flex-wrap: wrap;
+  }
+  .logo { color: white; font-size: 1.25rem; font-weight: 800; letter-spacing: -0.5px; flex: 1; }
+  .logo span { color: #fbbf24; }
+
+  /* SEARCH BAR */
+  .search-wrap {
+    background: white;
+    display: flex;
+    border-radius: 6px;
+    overflow: hidden;
+    width: 100%;
+    max-width: 480px;
+    box-shadow: 0 2px 6px rgba(0,0,0,0.15);
+  }
+  .search-wrap input {
+    flex: 1;
+    border: none;
+    padding: 10px 14px;
+    font-size: 0.9rem;
+    outline: none;
+    color: var(--text);
+  }
+  .search-wrap button {
+    background: #fbbf24;
+    border: none;
+    padding: 10px 18px;
+    cursor: pointer;
+    font-weight: bold;
+    font-size: 0.9rem;
+    color: #1a1a1a;
+  }
+
+  /* NAV */
+  nav {
+    background: white;
+    border-bottom: 2px solid var(--border);
+    overflow-x: auto;
+    display: flex;
+    position: sticky;
+    top: 0;
+    z-index: 99;
+    box-shadow: 0 1px 4px rgba(0,0,0,0.07);
+  }
+  nav a {
+    padding: 12px 16px;
+    text-decoration: none;
+    color: var(--muted);
+    font-size: 0.83rem;
+    font-weight: 600;
+    white-space: nowrap;
+    border-bottom: 3px solid transparent;
+    transition: all 0.15s;
+  }
+  nav a:hover, nav a.active { color: var(--primary); border-bottom-color: var(--primary); }
+
+  /* BREAKING TICKER */
+  .ticker {
+    background: var(--accent);
+    color: white;
+    padding: 7px 0;
+    display: flex;
+    align-items: center;
+    overflow: hidden;
+  }
+  .ticker-label {
+    background: #9b1c1c;
+    padding: 7px 14px;
+    font-size: 0.78rem;
+    font-weight: 800;
+    letter-spacing: 0.5px;
+    white-space: nowrap;
+    flex-shrink: 0;
+  }
+  .ticker-content {
+    display: flex;
+    animation: scroll 30s linear infinite;
+    white-space: nowrap;
+    font-size: 0.83rem;
+    padding-left: 20px;
+  }
+  .ticker-content span { margin-right: 50px; }
+  @keyframes scroll { from { transform: translateX(0); } to { transform: translateX(-50%); } }
+
+  /* LAYOUT */
+  .container { max-width: 1100px; margin: 0 auto; padding: 16px; display: grid; grid-template-columns: 1fr 300px; gap: 16px; }
+  @media (max-width: 768px) { .container { grid-template-columns: 1fr; } .sidebar { display: none; } }
+
+  /* POST CARDS */
+  .section-title {
+    font-size: 1rem;
+    font-weight: 800;
+    color: var(--text);
+    padding: 8px 0 10px;
+    border-bottom: 3px solid var(--primary);
+    margin-bottom: 14px;
+    display: flex;
+    align-items: center;
+    gap: 8px;
+  }
+
+  .post-card {
+    background: white;
+    border-radius: 8px;
+    border: 1px solid var(--border);
+    margin-bottom: 12px;
+    overflow: hidden;
+    display: flex;
+    transition: box-shadow 0.2s;
+    cursor: pointer;
+  }
+  .post-card:hover { box-shadow: 0 4px 12px rgba(0,0,0,0.1); }
+  .post-color {
+    width: 6px;
+    flex-shrink: 0;
+  }
+  .post-body { padding: 14px; flex: 1; }
+  .post-cat {
+    font-size: 0.7rem;
+    font-weight: 700;
+    color: white;
+    padding: 2px 8px;
+    border-radius: 3px;
+    display: inline-block;
+    margin-bottom: 6px;
+    text-transform: uppercase;
+  }
+  .post-title {
+    font-size: 0.95rem;
+    font-weight: 700;
+    color: var(--text);
+    line-height: 1.4;
+    margin-bottom: 6px;
+  }
+  .post-meta {
+    font-size: 0.75rem;
+    color: var(--muted);
+    display: flex;
+    gap: 12px;
+    flex-wrap: wrap;
+  }
+  .post-meta .new { color: var(--accent); font-weight: 700; }
+  .post-excerpt { font-size: 0.82rem; color: var(--muted); margin-top: 6px; line-height: 1.5; }
+
+  /* ARTICLE VIEW */
+  .article-view {
+    display: none;
+    background: white;
+    border-radius: 8px;
+    border: 1px solid var(--border);
+    padding: 20px;
+    margin-bottom: 12px;
+  }
+  .article-view.active { display: block; }
+  .article-list { }
+  .article-list.hidden { display: none; }
+
+  .back-btn {
+    background: var(--bg);
+    border: 1px solid var(--border);
+    padding: 7px 14px;
+    border-radius: 6px;
+    cursor: pointer;
+    font-size: 0.83rem;
+    margin-bottom: 14px;
+    color: var(--primary);
+    font-weight: 600;
+  }
+
+  .article-header { margin-bottom: 16px; }
+  .article-header h1 { font-size: 1.2rem; font-weight: 800; line-height: 1.4; margin-bottom: 8px; }
+  .article-meta { font-size: 0.78rem; color: var(--muted); display: flex; gap: 14px; flex-wrap: wrap; }
+  .article-meta .live { color: var(--accent); font-weight: 700; animation: blink 1s infinite; }
+  @keyframes blink { 0%,100% { opacity:1; } 50% { opacity:0.4; } }
+
+  .info-box {
+    background: #eff6ff;
+    border: 1px solid #bfdbfe;
+    border-radius: 6px;
+    padding: 12px 16px;
+    margin: 14px 0;
+    font-size: 0.85rem;
+  }
+  .info-box table { width: 100%; border-collapse: collapse; }
+  .info-box td { padding: 5px 8px; }
+  .info-box td:first-child { font-weight: 600; color: var(--primary-dark); width: 45%; }
+
+  .steps-box { margin: 14px 0; }
+  .steps-box h3 { font-size: 0.9rem; font-weight: 700; margin-bottom: 10px; }
+  .step-item { display: flex; gap: 10px; margin-bottom: 10px; align-items: flex-start; }
+  .step-num { background: var(--primary); color: white; width: 24px; height: 24px; border-radius: 50%; display: flex; align-items: center; justify-content: center; font-size: 0.78rem; font-weight: 700; flex-shrink: 0; }
+  .step-text { font-size: 0.85rem; color: var(--text); line-height: 1.5; padding-top: 2px; }
+
+  .download-btn {
+    display: block;
+    background: var(--green);
+    color: white;
+    text-decoration: none;
+    padding: 13px 20px;
+    border-radius: 7px;
+    text-align: center;
+    font-weight: 700;
+    font-size: 0.95rem;
+    margin: 16px 0;
+    border: none;
+    cursor: pointer;
+    width: 100%;
+    transition: background 0.2s;
+  }
+  .download-btn:hover { background: #046c4e; }
+
+  .objection-box {
+    background: #fff7ed;
+    border: 1px solid #fed7aa;
+    border-radius: 6px;
+    padding: 12px 16px;
+    margin: 14px 0;
+    font-size: 0.85rem;
+  }
+  .objection-box h3 { color: var(--orange); font-size: 0.88rem; margin-bottom: 6px; }
+
+  .notice-box {
+    background: #fef2f2;
+    border-left: 4px solid var(--accent);
+    padding: 10px 14px;
+    margin: 12px 0;
+    font-size: 0.82rem;
+    color: #7f1d1d;
+  }
+
+  /* SIDEBAR */
+  .sidebar { }
+  .widget {
+    background: white;
+    border: 1px solid var(--border);
+    border-radius: 8px;
+    padding: 14px;
+    margin-bottom: 14px;
+  }
+  .widget-title { font-size: 0.85rem; font-weight: 800; color: var(--text); margin-bottom: 12px; padding-bottom: 8px; border-bottom: 2px solid var(--primary); }
+  .widget-item { padding: 8px 0; border-bottom: 1px solid var(--border); font-size: 0.82rem; color: var(--text); cursor: pointer; display: flex; gap: 8px; align-items: flex-start; }
+  .widget-item:last-child { border-bottom: none; }
+  .widget-item:hover { color: var(--primary); }
+  .widget-dot { width: 6px; height: 6px; background: var(--primary); border-radius: 50%; margin-top: 5px; flex-shrink: 0; }
+
+  /* FOOTER */
+  footer {
+    background: var(--primary-dark);
+    color: #c7d7fe;
+    padding: 24px 16px;
+    text-align: center;
+    margin-top: 20px;
+    font-size: 0.82rem;
+  }
+  footer a { color: #c7d7fe; text-decoration: none; margin: 0 8px; }
+
+  @media (max-width: 600px) {
+    .logo { font-size: 1rem; }
+    .container { padding: 10px; gap: 10px; }
+  }
+</style>
+</head>
+<body>
+
+<!-- TOP BAR -->
+<div class="topbar">
+  <span>📅 आज: <span id="today-date"></span></span>
+  <span>📢 <a href="#">Telegram Join करें</a> | <a href="#">About Us</a></span>
+</div>
+
+<!-- HEADER -->
+<header>
+  <div class="logo">Exam<span>Key</span>.in</div>
+  <div class="search-wrap">
+    <input type="text" id="searchInput" placeholder="Exam खोजें... SSC, Railway, MPSC..." oninput="filterPosts()">
+    <button onclick="filterPosts()">🔍</button>
+  </div>
+</header>
+
+<!-- NAV -->
+<nav>
+  <a href="#" class="active" onclick="filterCat('all',this)">🏠 सभी</a>
+  <a href="#" onclick="filterCat('SSC',this)">📊 SSC</a>
+  <a href="#" onclick="filterCat('Railway',this)">🚂 Railway</a>
+  <a href="#" onclick="filterCat('UPSC',this)">🏛️ UPSC</a>
+  <a href="#" onclick="filterCat('MPSC',this)">🎯 MPSC</a>
+  <a href="#" onclick="filterCat('Bank',this)">🏦 Bank</a>
+  <a href="#" onclick="filterCat('Police',this)">👮 Police</a>
+  <a href="#" onclick="filterCat('NEET',this)">🏥 NEET/JEE</a>
+</nav>
+
+<!-- TICKER -->
+<div class="ticker">
+  <div class="ticker-label">🔴 LIVE</div>
+  <div class="ticker-content">
+    <span>🔥 SSC CGL Answer Key 2025 जारी — अभी Download करें</span>
+    <span>⚡ Railway RRB NTPC Answer Key 2025 — Objection Window Open</span>
+    <span>📢 MPSC Rajyaseva Uttartarika 2025 — PDF Download</span>
+    <span>🏦 IBPS PO Answer Key 2025 — Official Link Active</span>
+    <span>👮 Maharashtra Police Bharti Answer Key 2025</span>
+    <span>🔥 SSC CGL Answer Key 2025 जारी — अभी Download करें</span>
+    <span>⚡ Railway RRB NTPC Answer Key 2025 — Objection Window Open</span>
+    <span>📢 MPSC Rajyaseva Uttartarika 2025 — PDF Download</span>
+    <span>🏦 IBPS PO Answer Key 2025 — Official Link Active</span>
+    <span>👮 Maharashtra Police Bharti Answer Key 2025</span>
+  </div>
+</div>
+
+<!-- MAIN CONTENT -->
+<div class="container">
+  <main>
+    <!-- ARTICLE VIEW (hidden by default) -->
+    <div class="article-view" id="articleView">
+      <button class="back-btn" onclick="closeArticle()">← वापस जाएं</button>
+      <div id="articleContent"></div>
+    </div>
+
+    <!-- POST LIST -->
+    <div class="article-list" id="postList">
+      <div class="section-title">📋 Latest Answer Keys 2025</div>
+      <div id="postsContainer"></div>
+    </div>
+  </main>
+
+  <!-- SIDEBAR -->
+  <aside class="sidebar">
+    <div class="widget">
+      <div class="widget-title">🔥 Most Searched</div>
+      <div class="widget-item" onclick="openPost(0)"><div class="widget-dot"></div>SSC CGL Answer Key 2025</div>
+      <div class="widget-item" onclick="openPost(1)"><div class="widget-dot"></div>Railway RRB NTPC Answer Key</div>
+      <div class="widget-item" onclick="openPost(2)"><div class="widget-dot"></div>MPSC Uttartarika 2025</div>
+      <div class="widget-item" onclick="openPost(3)"><div class="widget-dot"></div>IBPS PO Answer Key</div>
+      <div class="widget-item" onclick="openPost(4)"><div class="widget-dot"></div>UPSC Prelims Answer Key</div>
+    </div>
+
+    <div class="widget">
+      <div class="widget-title">📅 Upcoming Exams</div>
+      <div class="widget-item"><div class="widget-dot"></div>SSC CHSL — July 2025</div>
+      <div class="widget-item"><div class="widget-dot"></div>IBPS Clerk — Aug 2025</div>
+      <div class="widget-item"><div class="widget-dot"></div>Railway Group D — Sep 2025</div>
+      <div class="widget-item"><div class="widget-dot"></div>MPSC STI — Oct 2025</div>
+      <div class="widget-item"><div class="widget-dot"></div>SBI PO — Nov 2025</div>
+    </div>
+
+    <div class="widget" style="background:#eff6ff; border-color:#bfdbfe;">
+      <div class="widget-title">📢 Telegram Join करें</div>
+      <p style="font-size:0.82rem; color:#1e429f; margin-bottom:10px;">Answer Key की सूचना सबसे पहले पाएं!</p>
+      <a href="#" style="display:block; background:#1a56db; color:white; text-align:center; padding:9px; border-radius:6px; font-size:0.83rem; font-weight:700; text-decoration:none;">✈️ Join Telegram Channel</a>
+    </div>
+  </aside>
+</div>
+
+<!-- FOOTER -->
+<footer>
+  <p style="margin-bottom:10px; font-weight:700; color:white;">ExamKey.in — India's #1 Answer Key Portal</p>
+  <p><a href="#">About Us</a> | <a href="#">Privacy Policy</a> | <a href="#">Contact</a> | <a href="#">Disclaimer</a></p>
+  <p style="margin-top:10px;">© 2025 ExamKey.in — All Rights Reserved | Disclaimer: हम Official Sources से Answer Key Share करते हैं।</p>
+</footer>
+
+<script>
+// Set today's date
+document.getElementById('today-date').textContent = new Date().toLocaleDateString('hi-IN', {day:'numeric', month:'long', year:'numeric'});
+
+// Posts data
+const posts = [
+  {
+    id: 0,
+    cat: 'SSC',
+    catColor: '#1a56db',
+    title: 'SSC CGL Answer Key 2025 PDF Download — Set A B C D Official',
+    date: '28 June 2025',
+    isNew: true,
+    excerpt: 'SSC CGL Tier-1 परीक्षा की Official Answer Key जारी हो गई है। सभी Sets की PDF यहाँ से Download करें।',
+    examName: 'SSC CGL Tier-1 2025',
+    examDate: '10-25 June 2025',
+    totalVacancy: '17,727',
+    officialSite: 'ssc.nic.in',
+    objectionStart: '29 June 2025',
+    objectionEnd: '2 July 2025',
+    objectionFee: '₹100 प्रति प्रश्न',
+    downloadLink: 'https://ssc.nic.in',
+    steps: [
+      'ssc.nic.in पर जाएं',
+      '"Answer Key" Section में जाएं',
+      'CGL 2025 Answer Key पर Click करें',
+      'Roll Number और Date of Birth डालें',
+      'PDF Download करें'
+    ],
+    content: `SSC CGL 2025 Tier-1 की Official Answer Key Staff Selection Commission (SSC) ने जारी कर दी है। 17,727 पदों के लिए यह परीक्षा 10 से 25 June 2025 के बीच आयोजित की गई थी।\n\nसभी candidates अपनी Answer Key Check करके अपने Expected Score का अनुमान लगा सकते हैं। गलत Answer पर Objection भी कर सकते हैं।`
+  },
+  {
+    id: 1,
+    cat: 'Railway',
+    catColor: '#057a55',
+    title: 'Railway RRB NTPC Answer Key 2025 — Objection Window Open',
+    date: '27 June 2025',
+    isNew: true,
+    excerpt: 'RRB NTPC CBT-1 Answer Key जारी। Objection Window खुली है — 2 July तक हरकत नोंदवा.',
+    examName: 'RRB NTPC CBT-1 2025',
+    examDate: '15-30 May 2025',
+    totalVacancy: '11,558',
+    officialSite: 'rrbcdg.gov.in',
+    objectionStart: '27 June 2025',
+    objectionEnd: '2 July 2025',
+    objectionFee: '₹100 प्रति प्रश्न (Correct होने पर Refund)',
+    downloadLink: 'https://www.rrbcdg.gov.in',
+    steps: [
+      'आपके Region की RRB Website पर जाएं',
+      '"NTPC Answer Key 2025" Link पर Click करें',
+      'Registration Number और DOB डालें',
+      'Answer Key देखें और Download करें',
+      'गलत Answer पर Objection करें'
+    ],
+    content: `Railway Recruitment Board ने RRB NTPC CBT-1 2025 की Official Answer Key जारी कर दी है। 11,558 पदों के लिए यह परीक्षा May 2025 में आयोजित की गई थी।\n\nCandidates अब Official Website पर जाकर Answer Key Check कर सकते हैं। Objection Window 27 June से 2 July 2025 तक Open है।`
+  },
+  {
+    id: 2,
+    cat: 'MPSC',
+    catColor: '#d03801',
+    title: 'MPSC Rajyaseva Uttartarika 2025 — PDF Download करा',
+    date: '25 June 2025',
+    isNew: true,
+    excerpt: 'MPSC Rajyaseva Purv Pariksha 2025 chi अधिकृत उत्तरतालिका जाहीर. PDF Download करा.',
+    examName: 'MPSC Rajyaseva Purv Pariksha 2025',
+    examDate: '18 May 2025',
+    totalVacancy: '524',
+    officialSite: 'mpsc.gov.in',
+    objectionStart: '26 June 2025',
+    objectionEnd: '30 June 2025',
+    objectionFee: 'प्रति प्रश्न ₹100',
+    downloadLink: 'https://mpsc.gov.in',
+    steps: [
+      'mpsc.gov.in वर जा',
+      '"Answer Key / उत्तरतालिका" section उघडा',
+      'Rajyaseva 2025 link वर click करा',
+      'Roll Number आणि Date of Birth टाका',
+      'PDF Download करा'
+    ],
+    content: `Maharashtra Public Service Commission (MPSC) ने Rajyaseva Purv Pariksha 2025 ची अधिकृत उत्तरतालिका जाहीर केली आहे. 524 जागांसाठी ही परीक्षा 18 May 2025 रोजी घेण्यात आली होती.\n\nउमेदवार आता अधिकृत वेबसाईटवर जाऊन उत्तरतालिका download करू शकतात. हरकत नोंदवण्याची मुदत 30 June 2025 पर्यंत आहे.`
+  },
+  {
+    id: 3,
+    cat: 'Bank',
+    catColor: '#5521b5',
+    title: 'IBPS PO Answer Key 2025 — Prelims Official PDF Download',
+    date: '24 June 2025',
+    isNew: false,
+    excerpt: 'IBPS PO Prelims 2025 Answer Key जारी। Online Objection 30 June तक करें।',
+    examName: 'IBPS PO Prelims 2025',
+    examDate: '20-21 June 2025',
+    totalVacancy: '4,455',
+    officialSite: 'ibps.in',
+    objectionStart: '25 June 2025',
+    objectionEnd: '30 June 2025',
+    objectionFee: '₹100 प्रति प्रश्न',
+    downloadLink: 'https://www.ibps.in',
+    steps: [
+      'ibps.in पर जाएं',
+      '"PO/MT Answer Key 2025" पर Click करें',
+      'Registration Number और Password डालें',
+      'Answer Key देखें',
+      '30 June से पहले Objection करें'
+    ],
+    content: `Institute of Banking Personnel Selection (IBPS) ने PO Prelims 2025 की Answer Key जारी कर दी है। 4,455 पदों के लिए यह परीक्षा 20-21 June 2025 को आयोजित की गई।\n\nCandidates अब ibps.in पर जाकर Answer Key Check और Download कर सकते हैं।`
+  },
+  {
+    id: 4,
+    cat: 'UPSC',
+    catColor: '#1a56db',
+    title: 'UPSC Prelims Answer Key 2025 — GS Paper 1 & 2 Official',
+    date: '22 June 2025',
+    isNew: false,
+    excerpt: 'UPSC Civil Services Prelims 2025 की Answer Key जारी। GS Paper 1 और CSAT दोनों की PDF Download करें।',
+    examName: 'UPSC CSE Prelims 2025',
+    examDate: '25 May 2025',
+    totalVacancy: '979',
+    officialSite: 'upsc.gov.in',
+    objectionStart: 'N/A',
+    objectionEnd: 'N/A',
+    objectionFee: 'UPSC में Objection नहीं होता',
+    downloadLink: 'https://upsc.gov.in',
+    steps: [
+      'upsc.gov.in पर जाएं',
+      '"Examinations" Section में जाएं',
+      '"Civil Services Prelims 2025" पर Click करें',
+      '"Answer Key" Download करें',
+      'GS Paper 1 और Paper 2 दोनों Check करें'
+    ],
+    content: `Union Public Service Commission (UPSC) ने Civil Services Preliminary Exam 2025 की Official Answer Key जारी कर दी है। 979 पदों के लिए यह परीक्षा 25 May 2025 को हुई थी।\n\nGS Paper-1 और CSAT (Paper-2) दोनों की Answer Key Official Website पर उपलब्ध है।`
+  },
+  {
+    id: 5,
+    cat: 'Police',
+    catColor: '#1f2937',
+    title: 'Maharashtra Police Bharti Answer Key 2025 — Constable Post',
+    date: '20 June 2025',
+    isNew: false,
+    excerpt: 'Maharashtra Police Constable Bharti 2025 chi उत्तरतालिका जाहीर. PDF Download करा.',
+    examName: 'Maharashtra Police Constable 2025',
+    examDate: '10-15 June 2025',
+    totalVacancy: '18,331',
+    officialSite: 'mahapolice.gov.in',
+    objectionStart: '21 June 2025',
+    objectionEnd: '28 June 2025',
+    objectionFee: '₹100 प्रति प्रश्न',
+    downloadLink: 'https://mahapolice.gov.in',
+    steps: [
+      'mahapolice.gov.in वर जा',
+      '"Recruitment / भरती" section उघडा',
+      'Constable 2025 Answer Key link वर click करा',
+      'Application Number आणि DOB टाका',
+      'उत्तरतालिका Download करा'
+    ],
+    content: `Maharashtra Police ने Constable Bharti 2025 ची अधिकृत उत्तरतालिका जाहीर केली आहे. 18,331 जागांसाठी ही परीक्षा June 2025 मध्ये घेण्यात आली.\n\nहरकत नोंदवण्याची मुदत 28 June 2025 पर्यंत आहे.`
+  },
+  {
+    id: 6,
+    cat: 'NEET',
+    catColor: '#9f1239',
+    title: 'NEET UG Answer Key 2025 — All Sets Official PDF NTA',
+    date: '18 June 2025',
+    isNew: false,
+    excerpt: 'NTA ने NEET UG 2025 की Official Answer Key जारी की। All Sets (AA, BB, CC, DD) Download करें।',
+    examName: 'NEET UG 2025',
+    examDate: '4 May 2025',
+    totalVacancy: 'Medical Colleges Admission',
+    officialSite: 'neet.nta.nic.in',
+    objectionStart: '19 June 2025',
+    objectionEnd: '25 June 2025',
+    objectionFee: '₹200 प्रति प्रश्न',
+    downloadLink: 'https://neet.nta.nic.in',
+    steps: [
+      'neet.nta.nic.in पर जाएं',
+      '"Answer Key" Link पर Click करें',
+      'Application Number और Password डालें',
+      'अपने Set की Answer Key Download करें',
+      'Challenge करने के लिए Objection Link पर जाएं'
+    ],
+    content: `National Testing Agency (NTA) ने NEET UG 2025 की Official Answer Key जारी कर दी है। 4 May 2025 को आयोजित इस परीक्षा में 24 लाख से अधिक Students ने भाग लिया।\n\nAll Sets (AA, BB, CC, DD) की Answer Key Official Website पर Available है।`
+  }
+];
+
+let currentCat = 'all';
+
+function renderPosts(filtered) {
+  const container = document.getElementById('postsContainer');
+  container.innerHTML = '';
+  if (filtered.length === 0) {
+    container.innerHTML = '<div style="text-align:center;padding:30px;color:#6b7280;">कोई Result नहीं मिला। अलग keyword try करें।</div>';
+    return;
+  }
+  filtered.forEach(p => {
+    const card = document.createElement('div');
+    card.className = 'post-card';
+    card.onclick = () => openPost(p.id);
+    card.innerHTML = `
+      <div class="post-color" style="background:${p.catColor}"></div>
+      <div class="post-body">
+        <span class="post-cat" style="background:${p.catColor}">${p.cat}</span>
+        ${p.isNew ? '<span class="post-cat" style="background:#e02424; margin-left:4px;">NEW</span>' : ''}
+        <div class="post-title">${p.title}</div>
+        <div class="post-excerpt">${p.excerpt}</div>
+        <div class="post-meta">
+          <span>📅 ${p.date}</span>
+          <span>🏛️ ${p.officialSite}</span>
+          ${p.isNew ? '<span class="new">🔴 LIVE</span>' : ''}
+        </div>
+      </div>
+    `;
+    container.appendChild(card);
+  });
+}
+
+function filterCat(cat, el) {
+  currentCat = cat;
+  document.querySelectorAll('nav a').forEach(a => a.classList.remove('active'));
+  el.classList.add('active');
+  applyFilters();
+}
+
+function filterPosts() {
+  applyFilters();
+}
+
+function applyFilters() {
+  const q = document.getElementById('searchInput').value.toLowerCase();
+  let filtered = posts;
+  if (currentCat !== 'all') filtered = filtered.filter(p => p.cat === currentCat);
+  if (q) filtered = filtered.filter(p => p.title.toLowerCase().includes(q) || p.cat.toLowerCase().includes(q));
+  renderPosts(filtered);
+}
+
+function openPost(id) {
+  const p = posts[id];
+  document.getElementById('postList').classList.add('hidden');
+  const view = document.getElementById('articleView');
+  view.classList.add('active');
+
+  const stepsHtml = p.steps.map((s,i) => `<div class="step-item"><div class="step-num">${i+1}</div><div class="step-text">${s}</div></div>`).join('');
+
+  document.getElementById('articleContent').innerHTML = `
+    <div class="article-header">
+      <span class="post-cat" style="background:${p.catColor}; color:white; padding:3px 10px; border-radius:3px; font-size:0.75rem; font-weight:700;">${p.cat}</span>
+      <h1 style="margin-top:8px;">${p.title}</h1>
+      <div class="article-meta">
+        <span>📅 ${p.date}</span>
+        <span>🌐 ${p.officialSite}</span>
+        ${p.isNew ? '<span class="live">🔴 LIVE Update</span>' : ''}
+      </div>
+    </div>
+
+    <div class="notice-box">⚠️ सभी Candidates: Official Website से ही Answer Key Download करें। Unofficial Sources से बचें।</div>
+
+    <p style="font-size:0.88rem; line-height:1.7; color:#374151;">${p.content.replace(/\n/g,'<br>')}</p>
+
+    <div class="info-box">
+      <h3 style="font-size:0.9rem; color:#1e429f; margin-bottom:10px;">📋 परीक्षा विवरण</h3>
+      <table>
+        <tr><td>परीक्षा का नाम</td><td>${p.examName}</td></tr>
+        <tr><td>परीक्षा तारीख</td><td>${p.examDate}</td></tr>
+        <tr><td>कुल पद</td><td>${p.totalVacancy}</td></tr>
+        <tr><td>Official Website</td><td>${p.officialSite}</td></tr>
+        <tr><td>Objection Start</td><td>${p.objectionStart}</td></tr>
+        <tr><td>Objection End</td><td>${p.objectionEnd}</td></tr>
+      </table>
+    </div>
+
+    <div class="steps-box">
+      <h3>📥 Answer Key कैसे Download करें?</h3>
+      ${stepsHtml}
+    </div>
+
+    <a class="download-btn" href="${p.downloadLink}" target="_blank">⬇️ Official Answer Key Download करें — ${p.officialSite}</a>
+
+    <div class="objection-box">
+      <h3>✏️ Objection / हरकत कैसे करें?</h3>
+      <p style="margin-top:4px; line-height:1.6;">यदि कोई Answer गलत लगे तो Official Website पर जाकर Objection कर सकते हैं।<br>
+      <strong>Objection Window:</strong> ${p.objectionStart} से ${p.objectionEnd} तक<br>
+      <strong>Objection Fee:</strong> ${p.objectionFee}</p>
+    </div>
+
+    <div style="background:#f0fdf4; border:1px solid #bbf7d0; border-radius:6px; padding:12px 16px; font-size:0.82rem; margin-top:12px;">
+      <strong style="color:#065f46;">📢 Telegram पर Join करें:</strong> Answer Key की सबसे पहले जानकारी पाने के लिए हमारा Telegram Channel Join करें।
+      <br><a href="#" style="color:#1a56db; font-weight:700;">👉 Join Telegram Channel</a>
+    </div>
+  `;
+  window.scrollTo(0, 0);
+}
+
+function closeArticle() {
+  document.getElementById('articleView').classList.remove('active');
+  document.getElementById('postList').classList.remove('hidden');
+}
+
+// Initial render
+renderPosts(posts);
+</script>
+</body>
+</html>
